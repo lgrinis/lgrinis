@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @lgrinis
 - 👀 I’m interested in Energy Systems
-- 🌱 I’m currently learning Data Science/Data Analytics
-- 📫 How to reach me email me
+- 🌱 I’m currently working in Energy Systems
+- 📫 How to reach me: email me
 
 <!---
 lgrinis/lgrinis is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
